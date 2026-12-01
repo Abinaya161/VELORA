@@ -52,3 +52,29 @@ GitHub: [Abinaya161](https://github.com/Abinaya161)
 ---
 
 Made with HTML, CSS and JavaScript.
+
+## 📸 Project Screenshots
+
+### Home Page
+![Home](screenshots/home.png)
+
+### Features
+![Features](screenshots/feature.png)
+
+### Pricing Plans
+![Pricing](screenshots/pricing.png)
+
+### Plan Comparison
+![Comparison](screenshots/comparison.png)
+
+### Contact Section
+![Contact](screenshots/convo.png)
+
+### FAQ Section
+![FAQ](screenshots/question.png)
+
+### Testimonials
+![Testimonials](screenshots/test.png)
+
+### Footer
+![Footer](screenshots/untitiled.png)
