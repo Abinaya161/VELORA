@@ -78,3 +78,5 @@ Made with HTML, CSS and JavaScript.
 
 ### Footer
 ![Footer](screenshots/untitiled.png)
+### Footer
+![Velora Footer](screenshots/untitiled.png)
