@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velora | Premium Pricing Plans</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <!-- NAVIGATION BAR -->
+
+<nav class="navbar">
+
+    <a href="#home" class="logo">VELORA<span>.</span></a>
+
+    <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <button class="nav-btn" id="getStartedButton">
+        Get Started
+    </button>
+
+    <!-- HAMBURGER BUTTON -->
+
+    <button class="menu-toggle" id="menuToggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false">
+        ☰
+    </button>
+
+</nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="tagline">SIMPLE PLANS. POWERFUL POSSIBILITIES.</p>
+
+        <h1>Choose a Plan That<br>
+            <span>Moves You Forward.</span>
+        </h1>
+
+        <p class="hero-description">
+            Flexible pricing designed to help you grow.
+            Choose the perfect plan and unlock your potential with Velora.
+        </p>
+
+        <a href="#pricing" class="hero-btn">Explore Plans →</a>
+    </div>
+
+    <div class="hero-decoration">
+        <div class="circle circle-one"></div>
+        <div class="circle circle-two"></div>
+
+        <div class="gold-card">
+            <span>✦</span>
+            <h3>Premium Experience</h3>
+            <p>Designed for your growth.</p>
+        </div>
+    </div>
+</section>
+
+<section class="features" id="features">
+    <div class="section-heading">
+        <p class="tagline">WHY VELORA?</p>
+        <h2>Everything You Need to <span>Grow</span></h2>
+    </div>
+
+    <div class="features-grid">
+        <div class="feature-box">
+            <div class="feature-icon">✦</div>
+            <h3>Flexible Plans</h3>
+            <p>Choose a subscription that suits your needs and budget.</p>
+        </div>
+
+        <div class="feature-box">
+            <div class="feature-icon">◇</div>
+            <h3>Premium Quality</h3>
+            <p>Enjoy a smooth and reliable experience with every plan.</p>
+        </div>
+
+        <div class="feature-box">
+            <div class="feature-icon">↗</div>
+            <h3>Grow Faster</h3>
+            <p>Get access to features that support your progress.</p>
+        </div>
+    </div>
+</section>
+
+<section class="pricing-section" id="pricing">
+    <div class="section-heading">
+        <p class="tagline">OUR PRICING</p>
+        <h2>Find Your Perfect <span>Plan</span></h2>
+        <p class="section-description">
+            Transparent pricing. No hidden surprises.
+        </p>
+    </div>
+
+    <div class="billing-toggle">
+        <span>Monthly</span>
+
+        <label class="switch">
+            <input type="checkbox" id="billingToggle">
+            <span class="slider"></span>
+        </label>
+
+        <span>Yearly</span>
+        <span class="save-label">SAVE MORE</span>
+    </div>
+
+    <div class="pricing-container">
+
+        <div class="pricing-card">
+            <div class="plan-icon">◇</div>
+            <h3>Basic</h3>
+            <p class="plan-description">Perfect for getting started.</p>
+
+            <div class="price" data-monthly="199" data-yearly="1999">
+                <span class="currency">₹</span>199
+                <small>/ month</small>
+            </div>
+
+            <p class="billing-note">Billed monthly</p>
+
+            <div class="card-divider"></div>
+
+            <ul class="plan-features">
+                <li>✓ Essential features</li>
+                <li>✓ Basic support</li>
+                <li>✓ Limited access</li>
+                <li>✓ Standard experience</li>
+            </ul>
+
+            <button class="choose-btn" data-plan="Basic">Choose Plan</button>
+        </div>
+
+        <div class="pricing-card popular-card">
+            <div class="popular-ribbon">MOST POPULAR</div>
+
+            <div class="plan-icon">✦</div>
+            <h3>Professional</h3>
+            <p class="plan-description">For people ready to grow.</p>
+
+            <div class="price" data-monthly="499" data-yearly="4999">
+                <span class="currency">₹</span>499
+                <small>/ month</small>
+            </div>
+
+            <p class="billing-note">Billed monthly</p>
+
+            <div class="card-divider"></div>
+
+            <ul class="plan-features">
+                <li>✓ Everything in Basic</li>
+                <li>✓ Advanced features</li>
+                <li>✓ Priority support</li>
+                <li>✓ Unlimited access</li>
+            </ul>
+
+            <button class="choose-btn gold-btn" data-plan="Professional">
+                Choose Plan
+            </button>
+        </div>
+
+        <div class="pricing-card premium-card">
+            <div class="best-ribbon">BEST VALUE</div>
+
+            <div class="plan-icon">♛</div>
+            <h3>Premium</h3>
+            <p class="plan-description">The complete experience.</p>
+
+            <div class="price" data-monthly="999" data-yearly="9999">
+                <span class="currency">₹</span>999
+                <small>/ month</small>
+            </div>
+
+            <p class="billing-note">Billed monthly</p>
+
+            <div class="card-divider"></div>
+
+            <ul class="plan-features">
+                <li>✓ Everything in Professional</li>
+                <li>✓ All premium features</li>
+                <li>✓ 24/7 dedicated support</li>
+                <li>✓ Exclusive benefits</li>
+            </ul>
+
+            <button class="choose-btn" data-plan="Premium">Choose Plan</button>
+        </div>
+
+    </div>
+</section>
+<!-- PLAN COMPARISON SECTION -->
+<section class="comparison-section" id="comparison">
+
+    <div class="section-heading">
+        <p class="tagline">COMPARE YOUR OPTIONS</p>
+        <h2>Find Your Perfect <span>Plan</span></h2>
+        <p class="section-description">
+            Compare all plans and choose the one that suits your needs.
+        </p>
+    </div>
+
+    <div class="comparison-table-wrapper">
+        <table class="comparison-table">
+
+            <thead>
+                <tr>
+                    <th>Features</th>
+                    <th>Basic</th>
+                    <th class="highlight-column">Professional</th>
+                    <th>Premium</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Monthly Price</td>
+                    <td>₹199</td>
+                    <td class="highlight-column">₹499</td>
+                    <td>₹999</td>
+                </tr>
+
+                <tr>
+                    <td>Yearly Price</td>
+                    <td>₹1,999</td>
+                    <td class="highlight-column">₹4,999</td>
+                    <td>₹9,999</td>
+                </tr>
+
+                <tr>
+                    <td>Basic Features</td>
+                    <td>✓</td>
+                    <td class="highlight-column">✓</td>
+                    <td>✓</td>
+                </tr>
+
+                <tr>
+                    <td>Advanced Features</td>
+                    <td>✕</td>
+                    <td class="highlight-column">✓</td>
+                    <td>✓</td>
+                </tr>
+
+                <tr>
+                    <td>Priority Support</td>
+                    <td>✕</td>
+                    <td class="highlight-column">✓</td>
+                    <td>✓</td>
+                </tr>
+
+                <tr>
+                    <td>Premium Access</td>
+                    <td>✕</td>
+                    <td class="highlight-column">✕</td>
+                    <td>✓</td>
+                </tr>
+
+                <tr>
+                    <td>Personal Assistance</td>
+                    <td>✕</td>
+                    <td class="highlight-column">✕</td>
+                    <td>✓</td>
+                </tr>
+            </tbody>
+
+        </table>
+    </div>
+
+</section>
+<!-- TESTIMONIALS SECTION -->
+
+<section class="testimonials-section" id="testimonials">
+
+    <div class="section-heading">
+        <p class="tagline">CUSTOMER EXPERIENCES</p>
+
+        <h2>What Our Customers <span>Say</span></h2>
+
+        <p class="section-description">
+            Discover why people choose Velora for their subscription needs.
+        </p>
+    </div>
+
+    <div class="testimonials-container">
+
+        <!-- REVIEW 1 -->
+
+        <div class="testimonial-card">
+
+            <div class="stars">★★★★★</div>
+
+            <p class="testimonial-text">
+                "Velora offers a simple and convenient way to compare
+                subscription plans. The pricing options are easy to understand."
+            </p>
+
+            <div class="customer-info">
+                <div class="customer-avatar">A</div>
+
+                <div>
+                    <h3>Alex Morgan</h3>
+                    <span>Basic Plan</span>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- REVIEW 2 -->
+
+        <div class="testimonial-card featured-review">
+
+            <div class="stars">★★★★★</div>
+
+            <p class="testimonial-text">
+                "I love the clean design and flexible pricing options.
+                Choosing the right plan was quick and effortless."
+            </p>
+
+            <div class="customer-info">
+                <div class="customer-avatar">S</div>
+
+                <div>
+                    <h3>Sarah Wilson</h3>
+                    <span>Professional Plan</span>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- REVIEW 3 -->
+
+        <div class="testimonial-card">
+
+            <div class="stars">★★★★★</div>
+
+            <p class="testimonial-text">
+                "The premium features and easy-to-use interface make
+                this platform a pleasant experience."
+            </p>
+
+            <div class="customer-info">
+                <div class="customer-avatar">D</div>
+
+                <div>
+                    <h3>Daniel Smith</h3>
+                    <span>Premium Plan</span>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- FAQ SECTION -->
+
+<section class="faq-section" id="faq">
+
+    <div class="section-heading">
+        <p class="tagline">GOT QUESTIONS?</p>
+        <h2>Frequently Asked <span>Questions</span></h2>
+        <p class="section-description">
+            Everything you need to know about Velora pricing plans.
+        </p>
+    </div>
+
+    <div class="faq-container">
+
+        <div class="faq-item">
+            <button class="faq-question">
+                What is Velora?
+                <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+                <p>
+                    Velora is a premium subscription pricing platform
+                    designed to offer flexible plans for different user needs.
+                </p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                Can I change my subscription plan?
+                <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+                <p>
+                    Yes. You can choose a different plan based on your
+                    requirements.
+                </p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                What is the difference between monthly and yearly billing?
+                <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+                <p>
+                    Monthly billing displays the monthly plan price,
+                    while yearly billing displays the annual plan price.
+                </p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                Are there any hidden charges?
+                <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+                <p>
+                    No. The displayed prices represent the subscription
+                    prices for each plan in this demonstration.
+                </p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                How do I select a plan?
+                <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+                <p>
+                    Choose your preferred plan, review the confirmation
+                    popup and click Confirm Selection.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+<!-- CONTACT SECTION -->
+
+<section class="contact-section" id="contact-form">
+
+    <div class="section-heading">
+        <p class="tagline">GET IN TOUCH</p>
+        <h2>Let's Start a <span>Conversation</span></h2>
+        <p class="section-description">
+            Have questions? We'd love to hear from you.
+        </p>
+    </div>
+
+    <div class="contact-container">
+
+        <form id="contactForm">
+
+            <div class="input-group">
+                <label for="contactName">Your Name</label>
+                <input type="text" id="contactName"
+                    placeholder="Enter your name" required>
+            </div>
+
+            <div class="input-group">
+                <label for="contactEmail">Email Address</label>
+                <input type="email" id="contactEmail"
+                    placeholder="Enter your email" required>
+            </div>
+
+            <div class="input-group">
+                <label for="contactSubject">Subject</label>
+                <input type="text" id="contactSubject"
+                    placeholder="Enter subject" required>
+            </div>
+
+            <div class="input-group">
+                <label for="contactMessage">Your Message</label>
+                <textarea id="contactMessage"
+                    placeholder="Write your message..."
+                    rows="5" required></textarea>
+            </div>
+
+            <button type="submit" class="contact-submit">
+                Send Message
+            </button>
+
+            <p id="contactSuccess" class="contact-success">
+                Your message has been submitted successfully!
+            </p>
+
+        </form>
+
+    </div>
+
+</section>
+
+<footer id="contact">
+    <div class="footer-content">
+        <a href="#" class="logo">VELORA<span>.</span></a>
+        <p>Make your next move a powerful one.</p>
+        <p class="copyright">© 2026 Velora. All rights reserved.</p>
+    </div>
+</footer>
+
+
+<!-- CUSTOM PLAN CONFIRMATION POPUP -->
+
+<div class="modal-overlay" id="planModal">
+
+    <div class="modal-box">
+
+        <button class="close-modal" id="closeModal">&times;</button>
+
+        <div class="modal-icon">✦</div>
+
+        <p class="modal-tagline">YOUR NEXT STEP STARTS HERE</p>
+
+        <h2>Confirm Your <span>Plan</span></h2>
+
+        <p class="modal-description">
+            Review your selection before continuing.
+        </p>
+
+        <div class="selected-plan-box">
+            <div>
+                <span class="detail-label">SELECTED PLAN</span>
+                <h3 id="modalPlanName">Professional</h3>
+            </div>
+
+            <div class="modal-price" id="modalPrice">₹499</div>
+        </div>
+
+        <div class="billing-detail">
+            <span>Billing Cycle</span>
+            <strong id="modalBilling">Monthly</strong>
+        </div>
+
+        <button class="confirm-btn" id="confirmPlan">
+            Confirm Selection →
+        </button>
+
+        <button class="cancel-btn" id="cancelPlan">
+            Go Back
+        </button>
+
+        <p class="modal-footer-text">
+            This is a demo selection. No payment will be processed.
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- SUCCESS POPUP -->
+
+<div class="modal-overlay" id="successModal">
+
+    <div class="modal-box success-box">
+
+        <div class="success-icon">✓</div>
+
+        <p class="modal-tagline">SELECTION SUCCESSFUL</p>
+
+        <h2>You're All <span>Set!</span></h2>
+
+        <p class="modal-description">
+            Your plan selection has been confirmed successfully.
+        </p>
+
+        <button class="confirm-btn" id="successClose">
+            Done
+        </button>
+
+    </div>
+
+</div>
+
+<!-- BACK TO TOP BUTTON -->
+
+<button id="backToTop" class="back-to-top" aria-label="Back to top">
+    ↑
+</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
