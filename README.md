@@ -75,8 +75,3 @@ Made with HTML, CSS and JavaScript.
 
 ### Testimonials
 ![Testimonials](screenshots/test.png)
-
-### Footer
-![Footer](screenshots/untitiled.png)
-### Footer
-![Velora Footer](screenshots/untitiled.png)
